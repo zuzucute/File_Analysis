@@ -27,12 +27,47 @@ Found this link in the line-based text data. Then, i copy and paste it in the br
 Question 3
 
 1. What can an attacker do with each port?
-   = attacker can do brute force attacks
+   - port 21 - an attacker can attempt to gain unauthorized file access
+   - port 22 - attackers can perform brute-force attacks to gain remote shell access
+   - port 80 -attackers can probe for wewb vulnerabilities
+   - port 139/445 - used for file sharing
+   
 2. What vulnerabilities are likely present based on the version?
-   backdoors
+   - vsftpd 2.3.4: Highly likely to contain the Backdoor Command Execution vulnerability
+   - Windows 7 SP1 (SMB): allows unauthenticated Remote Code Execution
+   - Apache 2.2.8: Likely vulnerable to various older Denial of Service
+     
 3. Which one is the highest risk and why?
-   Port 445 (SMB) because it is a Windows 7 machine (likely unpatched), allowing for full system takeover.
+   - Port 445 (SMB) because it is a Windows 7 machine (likely unpatched), allowing for full system takeover.
+
 4. What attack path can be built from this?
+   - reconnaisasance
+   - exploitation
+   - escalation
+     
+5. What should be the remediation?
+   - Update/Patch: Update vsftpd and Apache to the latest secure versions
+   - OS Upgrade: Windows 7 is End-of-Life; it should be upgraded to a supported version like Windows 10/11 or a patched Server OS
+   - Disable Unnecessary Services: Close Port 21 if FTP is not required, and use SFTP (Port 22) instead
+  
+
+Question 4
+
+Image 1
+TTL = 64
+
+Image 2
+TTL = 255
+
+Image 3
+TTL = 128
+
+Question 5
+
+1. What is the affected Port number
+   - 8009
+2. What is the Affected protocol
+   
    
 
 
