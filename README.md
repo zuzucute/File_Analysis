@@ -24,6 +24,8 @@ Found this link in the line-based text data. Then, i copy and paste it in the br
 *Finding: 
 <img width="1080" height="375" alt="image" src="https://github.com/user-attachments/assets/19e36fca-9ba5-463f-b193-33c434923fdb" />
 
+The flag is EOMACINAAMA.
+
 Question 3
 
 1. What can an attacker do with each port?
@@ -66,9 +68,25 @@ Question 5
 
 1. What is the affected Port number
    - 8009
+
+<img width="686" height="356" alt="Screenshot 2026-05-15 220355" src="https://github.com/user-attachments/assets/dd238456-0ec2-425c-9d77-5f78cc02b35c" />
+
 2. What is the Affected protocol
+AJP(Apache JServ Protocol)
+<img width="952" height="127" alt="Screenshot 2026-05-18 002909" src="https://github.com/user-attachments/assets/29e86062-95e4-4394-82f6-504e1f66849c" />
+
+3. What is the CVSS Score of vulnerability found
+9.8 (Critical)
+<img width="756" height="50" alt="image" src="https://github.com/user-attachments/assets/a1ff6c8f-786f-432d-bc3d-d45ed2621bc2" />
+
+4. Can you find any exploit related to this vulnerability?
+Yes, there are public exploits (e.g., via Metasploit or Python scripts) that allow an attacker to read arbitrary files from the web server
+
+5. Find CVE for this vulnerability.
+CVE-2020-1038
    
-   
+<img width="267" height="107" alt="image" src="https://github.com/user-attachments/assets/793fd9d5-1532-43e1-8def-b71de23b6875" />
+  
 
 
 
